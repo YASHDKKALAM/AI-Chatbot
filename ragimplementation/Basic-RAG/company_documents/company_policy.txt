@@ -1,0 +1,17 @@
+Company Name: Galaxy Technologies
+
+Working Hours:
+Employees work from Monday to Friday.
+Office timings are 9:00 AM to 6:00 PM.
+
+Leave Policy:
+Employees receive 20 paid leaves every year.
+Employees receive 10 sick leaves every year.
+Unused paid leaves can be carried forward up to 5 days.
+
+Work From Home:
+Employees can work from home 2 days per week.
+Manager approval is required.
+
+Salary:
+Employees receive their salary on the last working day of every month.
